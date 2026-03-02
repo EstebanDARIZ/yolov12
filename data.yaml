@@ -1,0 +1,11 @@
+path: /home/esteban-dreau-darizcuren/doctorat/dataset/dataset_split
+
+train: images/train
+val: images/val
+
+names:
+  0: Bait1_Squid
+  1: Bait2_Sardine
+  2: Ray
+  3: Sunfish
+  4: Calamr

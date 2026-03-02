@@ -1,0 +1,17 @@
+data: data.yaml
+model: yolo12n.pt
+epochs: 1
+batch: 16
+imgsz: 640       
+hsv_h: 0.03
+hsv_s: 0.4
+hsv_v: 0.4
+degrees: 179.0
+translate: 0.5
+scale: 0.5
+shear: 10.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.5
+mosaic: 0.5
+
